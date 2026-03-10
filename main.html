@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" type="image/x-icon" href="https://cdn-icons-png.flaticon.com/128/11065/11065706.png">
+    <link rel="stylesheet" href="b2.css"> 
+</head>
+<body style="text-align: center; padding: 10px;">
+    <div class="container">
+        <h1>Banking Applications</h1>
+        <nav class="main-nav">
+            <a href="acc.html">ACCOUNT</a>
+            <a href="prof.html">PROFILE</a>
+            <a href="lout.html">LOGOUT</a>
+        </nav>
+        <section class="form-section">
+            <div class="action-button">
+                <button class="btn btn-blue">WithDraw</button>
+                <button class="btn btn-grey">Deposit</button>
+                <button class="btn btn-teal">Summary</button><br>
+            </div>
+
+            <hr >
+            <form id="accountForm">
+                <h3>ADD ACCOUNT</h3>
+                <div class="input-group">
+                    <label for="acno">Account Number</label><br>
+                    <input type="number" id="acno" class="acno" value="" placeholder="Enter your Account Number"><br>
+                </div>
+                <div class="input-group">
+                    <label for="bname"></label>Bank Name<br>
+                    <input type="text" id="bname" class="bname" value="" placeholder="Enter your Bank name"><br>
+                </div>
+                <div class="input-group">
+                    <label for="icode"></label>IFSC Code<br>
+                    <input type="text" id="icode" class="icode" value="" placeholder="Enter your IFSC Code"><br>
+                </div>
+                <input onclick="showAlert()" class="sub-btn" type="submit" value="Submit">
+            </form>
+        </section>
+    </div>
+    <script src="b3.js"></script>
+</body>
+</html>
